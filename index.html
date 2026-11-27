@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concursos de Arquitectura</title>
+<meta name="description" content="Mapa y calendario de concursos, licitaciones, invitaciones abiertas y premios de arquitectura en Argentina y el mundo.">
+<meta name="theme-color" content="#1f4e79">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='7' fill='%231f4e79'/%3E%3Cpath d='M9 23V9h8v6h6v8z' fill='none' stroke='white' stroke-width='2.2' stroke-linejoin='round'/%3E%3Ccircle cx='21.5' cy='10.5' r='2.4' fill='%23E69F00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="vista-mapa movil-lista">
+<a class="saltar" href="#lista">Saltar a la lista de convocatorias</a>
+
+<header class="barra">
+  <a class="marca" href="#/" aria-label="Ir al inicio">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7"/><path d="M9 23V9h8v6h6v8z"/><circle cx="21.5" cy="10.5" r="2.4"/></svg>
+    <span class="marca-texto"><strong data-cfg="nombre">Concursos de Arquitectura</strong><small data-cfg="bajada"></small></span>
+  </a>
+  <nav class="pestanas" aria-label="Secciones">
+    <a href="#/" data-vista="mapa">Mapa</a>
+    <a href="#/calendario" data-vista="calendario">Calendario</a>
+    <a href="#/acerca" data-vista="acerca">Acerca</a>
+  </nav>
+</header>
+
+<div class="aviso-ejemplo" id="aviso-ejemplo" hidden>
+  <span>Estás viendo <strong>datos ficticios de ejemplo</strong> para probar el diseño.</span>
+  <button type="button" class="boton chico" id="salir-ejemplo">Salir del ejemplo</button>
+</div>
+
+<main class="contenido">
+  <aside class="lateral" id="lateral" aria-label="Filtros y resultados">
+    <div class="lateral-filtros">
+      <label class="buscador">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Buscar por nombre, organizador o lugar" autocomplete="off" aria-label="Buscar convocatorias">
+      </label>
+      <div class="atajos" id="atajos" role="group" aria-label="Atajos de búsqueda"></div>
+      <details class="filtros" id="filtros">
+        <summary><span>Filtros</span><span class="insignia" id="n-filtros" hidden></span></summary>
+        <div class="facetas" id="facetas"></div>
+      </details>
+    </div>
+    <div class="resultados-cabecera">
+      <p id="n-resultados" aria-live="polite"></p>
+      <button type="button" class="enlace" id="limpiar" hidden>Limpiar filtros</button>
+    </div>
+    <div class="lista" id="lista"></div>
+  </aside>
+
+  <section class="vista panel-mapa" id="panel-mapa" aria-label="Mapa de convocatorias">
+    <div id="mapa" class="mapa"></div>
+    <div class="mapa-controles">
+      <label class="interruptor-mapa"><input type="checkbox" id="filtro-zona"><span>Mostrar en la lista sólo esta zona</span></label>
+      <button type="button" class="chip-flotante" id="sin-sitio" hidden></button>
+    </div>
+    <details class="leyenda"><summary>Referencias</summary><div class="leyenda-cuerpo" id="leyenda"></div></details>
+    <div class="mapa-error" id="mapa-error" hidden></div>
+  </section>
+
+  <section class="vista panel-calendario" id="panel-calendario" aria-label="Calendario de cierres" hidden>
+    <div class="calendario-cabecera">
+      <div>
+        <h2>Próximos cierres</h2>
+        <p class="sutil">Fechas de cierre y de inscripción de las convocatorias que coinciden con tus filtros.</p>
+      </div>
+      <button type="button" class="boton" id="descargar-ics">Descargar calendario (.ics)</button>
+    </div>
+    <div id="agenda" class="agenda"></div>
+  </section>
+
+  <section class="vista panel-acerca" id="panel-acerca" hidden>
+    <article class="prosa">
+      <h2>Acerca de este sitio</h2>
+      <p>Reunimos en un solo lugar concursos, licitaciones, invitaciones abiertas y premios de arquitectura de Argentina y del mundo, con un mapa, filtros y un calendario de cierres.</p>
+      <h3>Cómo se arma la información</h3>
+      <ul>
+        <li>Consultamos sitios oficiales e institucionales respetando sus reglas de acceso (robots.txt) y con pausas entre consultas.</li>
+        <li>Una herramienta ordena los datos clave (fechas, costo, alcance y lugar) y una persona los revisa antes de publicarlos.</li>
+        <li>Publicamos sólo datos y un resumen propio. Las bases, los textos y las imágenes pertenecen a sus autores: siempre enlazamos a la fuente oficial.</li>
+      </ul>
+      <h3>Importante</h3>
+      <p>La información es de referencia. Antes de participar, verificá siempre las bases oficiales: las fechas y las condiciones pueden cambiar.</p>
+      <h3>Correcciones y bajas</h3>
+      <p id="texto-contacto">Si organizás una convocatoria y querés corregirla o pedir que la retiremos, escribinos: lo resolvemos en un plazo máximo de 72 horas.</p>
+      <h3>Privacidad</h3>
+      <p>Este sitio no usa cookies ni herramientas de seguimiento.</p>
+      <h3>Créditos</h3>
+      <p>Mapa con <a href="https://maplibre.org" target="_blank" rel="noopener">MapLibre</a> y teselas de <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>; datos del mapa © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">colaboradores de OpenStreetMap</a>. Ubicaciones en Argentina: <a href="https://www.argentina.gob.ar/datos-abiertos/georef" target="_blank" rel="noopener">Georef</a> (datos.gob.ar). Tipos de cambio aproximados: <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>.</p>
+    </article>
+  </section>
+</main>
+
+<nav class="conmutador" aria-label="Cambiar entre lista y mapa">
+  <button type="button" data-movil="lista" aria-pressed="true">Lista</button>
+  <button type="button" data-movil="mapa" aria-pressed="false">Mapa</button>
+</nav>
+
+<div class="ficha" id="ficha" hidden>
+  <div class="ficha-fondo" data-cerrar></div>
+  <article class="ficha-panel" id="ficha-panel" role="dialog" aria-modal="true" aria-labelledby="ficha-titulo" tabindex="-1"></article>
+</div>
+
+<div class="tostada" id="tostada" role="status" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

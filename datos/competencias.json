@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "generado": "2026-11-27T15:12:02-03:00",
+  "convocatorias": [
+    {
+      "id": "concurso-provincial-de-ideas-y-anteproyecto-proyecto-empaque-finnegans-concordia-2026",
+      "slug": "concurso-provincial-de-ideas-y-anteproyecto-proyecto-empaque-finnegans-concordia-2026",
+      "titulo": "Concurso Provincial de Ideas y Anteproyecto «Proyecto Empaque Finnegans» (Concordia)",
+      "resumen": "Concurso provincial de ideas y anteproyecto, abierto, no vinculante y a una sola vuelta, para rehabilitar la planta alta de un edificio en San Juan y Espino, en Concordia, como sede de la empresa Finnegans. Lo organiza el Colegio de Arquitectos de Entre Ríos (CAPER) con auspicio de FADEA.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "anteproyecto"
+      ],
+      "modalidad_entrada": "sin_dato",
+      "aranceles": [],
+      "alcance": "local_ar",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": "Concurso de alcance provincial (Entre Ríos)",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "AR",
+        "provincia": "Entre Ríos",
+        "provincia_iso": "AR-E",
+        "ciudad": "Concordia",
+        "lat": -31.39745,
+        "lng": -58.0172,
+        "precision": "ciudad"
+      },
+      "fechas": {
+        "apertura": "2026-11-06",
+        "cierre_inscripcion": "2026-12-02",
+        "cierre": "2026-12-09",
+        "resultados": "2026-12-16",
+        "cierre_hora_informada": false
+      },
+      "premios": {
+        "total": 11255752.0,
+        "moneda": "ARS",
+        "detalle": "1.er premio $7.879.272; 2.º $3.376.480"
+      },
+      "organizador": {
+        "nombre": "Colegio de Arquitectos de la Provincia de Entre Ríos (CAPER)",
+        "tipo": "colegio_profesional"
+      },
+      "url_oficial": "https://www.colegioarquitectos.org.ar/abrio-el-concurso-provincial-de-ideas-y-anteproyecto-para-el-edificio-proyecto-empaque-finnegans-en-concordia/",
+      "url_bases": "https://concursos.capsf.ar/concursos/finneg",
+      "fuentes": [
+        {
+          "nombre": "www.colegioarquitectos.org.ar",
+          "url": "https://www.colegioarquitectos.org.ar/abrio-el-concurso-provincial-de-ideas-y-anteproyecto-para-el-edificio-proyecto-empaque-finnegans-en-concordia/",
+          "rol": "oficial",
+          "visto": "2026-11-27T14:55:24-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-27T15:12:01-03:00",
+      "estado_manual": null,
+      "confianza": 0.7,
+      "agregado": "2026-11-27T15:12:01-03:00"
+    },
+    {
+      "id": "concurso-nacional-de-ideas-y-anteproyectos-nuevo-hospital-pediatrico-de-san-luis-2027",
+      "slug": "concurso-nacional-de-ideas-y-anteproyectos-nuevo-hospital-pediatrico-de-san-luis-2027",
+      "titulo": "Concurso Nacional de Ideas y Anteproyectos «Nuevo Hospital Pediátrico de San Luis»",
+      "resumen": "Concurso nacional de ideas y anteproyectos para un nuevo hospital pediátrico en la provincia de San Luis, que reemplazará al actual. Lo organiza el Gobierno de la Provincia de San Luis con el Colegio de Arquitectos de San Luis; las bases y la inscripción son gratuitas para profesionales matriculados en entidades de FADEA.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "anteproyecto"
+      ],
+      "modalidad_entrada": "gratuita_abierta",
+      "aranceles": [],
+      "alcance": "local_ar",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": "Arquitectas y arquitectos matriculados y habilitados en cualquier entidad adherida a FADEA",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "AR",
+        "provincia": "San Luis",
+        "provincia_iso": "AR-D",
+        "ciudad": "San Luis",
+        "lat": -33.30209,
+        "lng": -66.33685,
+        "precision": "ciudad"
+      },
+      "fechas": {
+        "apertura": "2026-10-06",
+        "cierre_inscripcion": null,
+        "cierre": "2027-02-01",
+        "resultados": "2027-03-15",
+        "cierre_hora_informada": false
+      },
+      "premios": {
+        "total": 200000000.0,
+        "moneda": "ARS",
+        "detalle": "1.er premio $100.000.000; 2.º $60.000.000; 3.º $30.000.000; dos menciones de $5.000.000"
+      },
+      "organizador": {
+        "nombre": "Gobierno de la Provincia de San Luis (Ministerio de Salud), con el Colegio de Arquitectos de San Luis",
+        "tipo": "organismo_publico"
+      },
+      "url_oficial": "https://carqsanluis.org.ar/concursos/hospital-pediatrico/",
+      "url_bases": "https://carqsanluis.org.ar/concursos/hospital-pediatrico/bases-concurso-hospital-pediatrico.pdf",
+      "fuentes": [
+        {
+          "nombre": "Colegio de Arquitectos de San Luis",
+          "url": "https://carqsanluis.org.ar/concursos/hospital-pediatrico/",
+          "rol": "oficial",
+          "visto": "2026-11-27T18:11:56.709Z"
+        }
+      ],
+      "fecha_verificacion": "2026-11-27T15:12:01-03:00",
+      "estado_manual": null,
+      "confianza": 0.8,
+      "agregado": "2026-11-27T15:12:01-03:00"
+    },
+    {
+      "id": "concurso-provincial-de-ideas-y-anteproyecto-parque-diagonal-fundacion-galvez-2027",
+      "slug": "concurso-provincial-de-ideas-y-anteproyecto-parque-diagonal-fundacion-galvez-2027",
+      "titulo": "Concurso Provincial de Ideas y Anteproyecto «Parque Diagonal Fundación» (Gálvez)",
+      "resumen": "Concurso provincial de ideas y anteproyecto, no vinculante y a una sola vuelta, para reordenar y recuperar unas 17 hectáreas de la parcela ferroviaria de Gálvez como un gran parque público, con movilidad sustentable y puesta en valor del patrimonio ferroviario. Lo organiza el Colegio de Arquitectura y Urbanismo de Santa Fe, con la Municipalidad de Gálvez como promotora.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "paisaje",
+        "urbano"
+      ],
+      "modalidad_entrada": "sin_dato",
+      "aranceles": [],
+      "alcance": "local_ar",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": "Arquitectas y arquitectos matriculados en el CAUPSF; los equipos pueden sumar profesionales de otras disciplinas y estudiantes",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "AR",
+        "provincia": "Santa Fe",
+        "provincia_iso": "AR-S",
+        "ciudad": "Gálvez",
+        "lat": -32.03028,
+        "lng": -61.22433,
+        "precision": "ciudad"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-02-15",
+        "cierre": "2027-02-15",
+        "resultados": "2027-02-22",
+        "cierre_hora_informada": false
+      },
+      "premios": {
+        "total": 19500000.0,
+        "moneda": "ARS",
+        "detalle": "1.er premio $14.000.000; 2.º $4.000.000; 3.º $1.500.000; menciones sin asignación económica"
+      },
+      "organizador": {
+        "nombre": "Colegio de Arquitectura y Urbanismo de la Provincia de Santa Fe (CAUPSF) y Municipalidad de Gálvez",
+        "tipo": "colegio_profesional"
+      },
+      "url_oficial": "https://concursos.capsf.ar/concursos/galvez",
+      "url_bases": "https://drive.google.com/drive/folders/14sYni7md5rrC62QjNgT-o5xyWU2C9g5s?usp=sharing",
+      "fuentes": [
+        {
+          "nombre": "concursos.capsf.ar",
+          "url": "https://concursos.capsf.ar/concursos/galvez",
+          "rol": "oficial",
+          "visto": "2026-11-27T14:55:18-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-27T15:12:01-03:00",
+      "estado_manual": null,
+      "confianza": 0.75,
+      "agregado": "2026-11-27T15:12:01-03:00"
+    },
+    {
+      "id": "ciudad-8-concurso-nacional-de-ideas-para-el-sur-de-la-ciudad-2027",
+      "slug": "ciudad-8-concurso-nacional-de-ideas-para-el-sur-de-la-ciudad-2027",
+      "titulo": "Ciudad 8 – Concurso Nacional de Ideas para el Sur de la Ciudad",
+      "resumen": "Concurso nacional de ideas y propuesta urbanística, no vinculante y a una sola prueba, para el desarrollo integral de unas 80 hectáreas de la Comuna 8, en el sur de la Ciudad de Buenos Aires. Lo organiza la Sociedad Central de Arquitectos con auspicio de FADEA y las bases no tienen costo.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "urbano"
+      ],
+      "modalidad_entrada": "gratuita_abierta",
+      "aranceles": [],
+      "alcance": "local_ar",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": null,
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "AR",
+        "provincia": "Ciudad Autónoma de Buenos Aires",
+        "provincia_iso": "AR-C",
+        "ciudad": "Buenos Aires",
+        "lat": -34.60842,
+        "lng": -58.37213,
+        "precision": "ciudad"
+      },
+      "fechas": {
+        "apertura": "2026-11-08",
+        "cierre_inscripcion": null,
+        "cierre": "2027-02-26",
+        "resultados": null,
+        "cierre_hora_informada": false
+      },
+      "premios": {
+        "total": 47000000.0,
+        "moneda": "ARS",
+        "detalle": "1.er premio $30.000.000; 2.º $12.000.000; 3.º $5.000.000"
+      },
+      "organizador": {
+        "nombre": "Sociedad Central de Arquitectos (SCA), con auspicio de FADEA",
+        "tipo": "colegio_profesional"
+      },
+      "url_oficial": "https://socearq.org/Concurso/ciudad-8-concurso-nacional-de-ideas/",
+      "url_bases": "https://drive.google.com/file/d/159jGqA80fyhR4PwQCdm36qX2yIWBkU24/view?usp=sharing",
+      "fuentes": [
+        {
+          "nombre": "Sociedad Central de Arquitectos (SCA)",
+          "url": "https://socearq.org/Concurso/ciudad-8-concurso-nacional-de-ideas/",
+          "rol": "institucional",
+          "visto": "2026-11-27T14:26:04-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-27T15:12:01-03:00",
+      "estado_manual": null,
+      "confianza": 0.65,
+      "agregado": "2026-11-27T15:12:01-03:00"
+    }
+  ],
+  "tasas": {
+    "base": "USD",
+    "fecha": "Fri, 27 Nov 2026 00:02:31 +0000",
+    "fuente": "ExchangeRate-API (exchangerate-api.com)",
+    "valores": {
+      "ARS": 1600.6872
+    }
+  }
+}
