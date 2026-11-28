@@ -1,7 +1,68 @@
 {
   "version": 1,
-  "generado": "2026-11-27T15:12:02-03:00",
+  "generado": "2026-11-28T15:47:57-03:00",
   "convocatorias": [
+    {
+      "id": "concurso-provincial-de-ideas-una-vuelta-al-centro-galeria-oriental-2026",
+      "slug": "concurso-provincial-de-ideas-una-vuelta-al-centro-galeria-oriental-2026",
+      "titulo": "Concurso Provincial de Ideas «Una Vuelta al Centro – Galería Oriental»",
+      "resumen": "Concurso provincial de ideas para revitalizar la Galería Oriental y repensar cómo se habitan las galerías del centro de Córdoba. La inscripción cierra el 30 de noviembre a las 23:59 y los trabajos se entregan hasta el 2 de diciembre a las 16:00. Reparte US$ 15.000 en premios; las bases y el costo están en la plataforma de autogestión del Colegio.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "urbano",
+        "galerías"
+      ],
+      "modalidad_entrada": "sin_dato",
+      "aranceles": [],
+      "alcance": "local_ar",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": "Concurso provincial: las condiciones de participación, las bases y la inscripción están en la plataforma de autogestión del Colegio de Arquitectos de la Provincia de Córdoba (requiere usuario)",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "AR",
+        "provincia": "Córdoba",
+        "provincia_iso": "AR-X",
+        "ciudad": "Córdoba",
+        "lat": -31.41505,
+        "lng": -64.17911,
+        "precision": "ciudad"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2026-11-30",
+        "cierre": "2026-12-02T16:00:00-03:00",
+        "resultados": "2026-12-14",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": 15000.0,
+        "moneda": "USD",
+        "detalle": "1.er premio US$ 10.000; 2.º premio US$ 5.000; menciones honoríficas a criterio del jurado"
+      },
+      "organizador": {
+        "nombre": "Colegio de Arquitectos de la Provincia de Córdoba (CAPC) y Regional 1, con adhesión de la Municipalidad de Córdoba; promueve la Confitería Oriental y auspicia F",
+        "tipo": "colegio_profesional"
+      },
+      "url_oficial": "https://fadea.org.ar/concurso/concurso-provincial-de-ideas-una-vuelta-al-centro-galeria-oriental/",
+      "url_bases": null,
+      "fuentes": [
+        {
+          "nombre": "fadea.org.ar",
+          "url": "https://fadea.org.ar/concurso/concurso-provincial-de-ideas-una-vuelta-al-centro-galeria-oriental/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:53-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:47:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.45,
+      "agregado": "2026-11-28T15:47:57-03:00"
+    },
     {
       "id": "concurso-provincial-de-ideas-y-anteproyecto-proyecto-empaque-finnegans-concordia-2026",
       "slug": "concurso-provincial-de-ideas-y-anteproyecto-proyecto-empaque-finnegans-concordia-2026",
@@ -63,6 +124,67 @@
       "agregado": "2026-11-27T15:12:01-03:00"
     },
     {
+      "id": "concurso-de-proyectos-con-intervencion-de-jurado-para-la-recuperacion-de-las-baj-2027",
+      "slug": "concurso-de-proyectos-con-intervencion-de-jurado-para-la-recuperacion-de-las-baj-2027",
+      "titulo": "Concurso de proyectos con intervención de jurado para la recuperación de las bajadas cubiertas del Palacio Real de Madrid y su conexión con el Campo del Moro",
+      "resumen": "Concurso público de proyectos con jurado, en procedimiento abierto, para recuperar las bajadas cubiertas del Palacio Real de Madrid y conectarlas con los jardines del Campo del Moro. Los pliegos son de acceso libre y gratuito, y el primer premio se descuenta de los honorarios del proyecto que se contrata al ganador.",
+      "tipo": "concurso",
+      "categorias": [
+        "patrimonio",
+        "paisaje",
+        "proyecto"
+      ],
+      "modalidad_entrada": "sin_dato",
+      "aranceles": [],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": "Los requisitos para participar (titulación y solvencia) están en la cláusula 5 del pliego (PCAP): revisalos antes de inscribirte",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "ES",
+        "provincia": "Madrid",
+        "provincia_iso": null,
+        "ciudad": "Madrid",
+        "lat": 40.41794,
+        "lng": -3.71431,
+        "precision": "exacta"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": null,
+        "cierre": "2027-01-25T14:00:00+01:00",
+        "resultados": null,
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": 85000.0,
+        "moneda": "EUR",
+        "detalle": "1.º 30.000 € (a cuenta de honorarios), 2.º 20.000 €, 3.º 15.000 € y dos accésits de 10.000 € (sin IVA)"
+      },
+      "organizador": {
+        "nombre": "Secretaría General de Agenda Urbana, Vivienda y Arquitectura (Ministerio de Vivienda y Agenda Urbana de España)",
+        "tipo": "organismo_publico"
+      },
+      "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38005",
+      "url_bases": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uN%2FqF64YcKMIYE3ZiZ%2BxmQ%3D%3D",
+      "fuentes": [
+        {
+          "nombre": "www.boe.es",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38005",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:52-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.7,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
       "id": "concurso-nacional-de-ideas-y-anteproyectos-nuevo-hospital-pediatrico-de-san-luis-2027",
       "slug": "concurso-nacional-de-ideas-y-anteproyectos-nuevo-hospital-pediatrico-de-san-luis-2027",
       "titulo": "Concurso Nacional de Ideas y Anteproyectos «Nuevo Hospital Pediátrico de San Luis»",
@@ -121,6 +243,67 @@
       "estado_manual": null,
       "confianza": 0.8,
       "agregado": "2026-11-27T15:12:01-03:00"
+    },
+    {
+      "id": "concurso-de-arquitectura-richard-h-driehaus-2025-2027",
+      "slug": "concurso-de-arquitectura-richard-h-driehaus-2025-2027",
+      "titulo": "Concurso de Arquitectura Richard H. Driehaus 2025-2027",
+      "resumen": "Concurso internacional de arquitectura tradicional con tres emplazamientos en España: Aracena (Huelva), Frigiliana (Málaga) y Sahagún (León). La inscripción es gratuita y se puede presentar una propuesta por cada sitio. Da un primer premio de 12.000 € por emplazamiento; el jurado se reúne en marzo y los ganadores se publican en mayo de 2027.",
+      "tipo": "concurso",
+      "categorias": [
+        "patrimonio",
+        "urbano",
+        "arquitectura tradicional"
+      ],
+      "modalidad_entrada": "gratuita_abierta",
+      "aranceles": [],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": false,
+        "texto": "Personas físicas o jurídicas de cualquier país; hasta 4 autores por equipo y al menos uno habilitado para ejercer la arquitectura",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "ES",
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": "Aracena, Frigiliana y Sahagún",
+        "lat": 39.32607,
+        "lng": -4.83798,
+        "precision": "pais"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": null,
+        "cierre": "2027-02-11T19:00:00+01:00",
+        "resultados": null,
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": null,
+        "moneda": null,
+        "detalle": "Por cada uno de los 3 emplazamientos: primer premio de 12.000 € y hasta 3 menciones de honor de 2.000 € (sin IVA)"
+      },
+      "organizador": {
+        "nombre": "Fundación Culturas Constructivas Tradicionales",
+        "tipo": "ong"
+      },
+      "url_oficial": "https://culturasconstructivas.org/iniciativas/concurso/concurso-de-arquitectura-richard-h-driehaus/edicion-actual/",
+      "url_bases": "https://culturasconstructivas.org/wp-content/uploads/2026/10/Bases-del-Concurso-2027-2.pdf",
+      "fuentes": [
+        {
+          "nombre": "culturasconstructivas.org",
+          "url": "https://culturasconstructivas.org/iniciativas/concurso/concurso-de-arquitectura-richard-h-driehaus/edicion-actual/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:43-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.9,
+      "agregado": "2026-11-28T15:42:57-03:00"
     },
     {
       "id": "concurso-provincial-de-ideas-y-anteproyecto-parque-diagonal-fundacion-galvez-2027",
@@ -184,10 +367,86 @@
       "agregado": "2026-11-27T15:12:01-03:00"
     },
     {
+      "id": "the-quiet-tower-international-architecture-competition-2027",
+      "slug": "the-quiet-tower-international-architecture-competition-2027",
+      "titulo": "The Quiet Tower International Architecture Competition",
+      "resumen": "Concurso de ideas de Buildner para una torre de observación y retiro en la costa báltica de Letonia, cerca del cabo Kolka, impulsado por un propietario privado. Está abierto a todos y no pide título profesional. Cuesta 140 € (120 € para estudiantes) más IVA y reparte 10.000 € en premios.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "paisaje",
+        "torre"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 140.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-01-13"
+        },
+        {
+          "monto": 120.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-01-13"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Abierto a todos, sin título profesional; individual o equipos de hasta 4",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "LV",
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": "Kolka",
+        "lat": 57.74655,
+        "lng": 22.5895,
+        "precision": "ciudad"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-01-13",
+        "cierre": "2027-02-15T23:59:00+00:00",
+        "resultados": "2027-04-06",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": 10000.0,
+        "moneda": "EUR",
+        "detalle": "1.º 5.000 €, 2.º 2.500 €, 3.º 1.000 €, premio estudiante 1.000 € y premio a la sustentabilidad 500 €"
+      },
+      "organizador": {
+        "nombre": "Buildner",
+        "tipo": "plataforma_comercial"
+      },
+      "url_oficial": "https://architecturecompetitions.com/quiettower/",
+      "url_bases": null,
+      "fuentes": [
+        {
+          "nombre": "architecturecompetitions.com",
+          "url": "https://architecturecompetitions.com/quiettower/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:16-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.75,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
       "id": "ciudad-8-concurso-nacional-de-ideas-para-el-sur-de-la-ciudad-2027",
       "slug": "ciudad-8-concurso-nacional-de-ideas-para-el-sur-de-la-ciudad-2027",
       "titulo": "Ciudad 8 – Concurso Nacional de Ideas para el Sur de la Ciudad",
-      "resumen": "Concurso nacional de ideas y propuesta urbanística, no vinculante y a una sola prueba, para el desarrollo integral de unas 80 hectáreas de la Comuna 8, en el sur de la Ciudad de Buenos Aires. Lo organiza la Sociedad Central de Arquitectos con auspicio de FADEA y las bases no tienen costo.",
+      "resumen": "Concurso nacional de ideas, no vinculante y a una sola prueba, para el desarrollo urbano integral de unas 80 hectáreas de la Comuna 8, en el sur de la Ciudad de Buenos Aires. Lo promueve el Gobierno de la Ciudad, lo organiza la Sociedad Central de Arquitectos con auspicio de FADEA y las bases no tienen costo.",
       "tipo": "concurso",
       "categorias": [
         "ideas",
@@ -225,7 +484,7 @@
         "detalle": "1.er premio $30.000.000; 2.º $12.000.000; 3.º $5.000.000"
       },
       "organizador": {
-        "nombre": "Sociedad Central de Arquitectos (SCA), con auspicio de FADEA",
+        "nombre": "Sociedad Central de Arquitectos (SCA); promueve el Gobierno de la Ciudad de Buenos Aires y auspicia FADEA",
         "tipo": "colegio_profesional"
       },
       "url_oficial": "https://socearq.org/Concurso/ciudad-8-concurso-nacional-de-ideas/",
@@ -238,18 +497,569 @@
           "visto": "2026-11-27T14:26:04-03:00"
         }
       ],
-      "fecha_verificacion": "2026-11-27T15:12:01-03:00",
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
       "estado_manual": null,
-      "confianza": 0.65,
+      "confianza": 0.9,
       "agregado": "2026-11-27T15:12:01-03:00"
+    },
+    {
+      "id": "international-architecture-design-awards-iada-2027",
+      "slug": "international-architecture-design-awards-iada-2027",
+      "titulo": "International Architecture & Design Awards (IADA) 2027",
+      "resumen": "Premio internacional para proyectos construidos y conceptuales de arquitectura, interiorismo, paisaje, producto y otras disciplinas. La tarifa sube por etapas, de 170 USD hasta el 18 de diciembre a 260 USD en la última, y los estudiantes pagan la mitad. Los proyectos se cargan hasta el 12 de abril y los ganadores se anuncian el 14 de mayo de 2027.",
+      "tipo": "premio",
+      "categorias": [
+        "premio",
+        "interiorismo",
+        "paisaje"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 170.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2026-12-18"
+        },
+        {
+          "monto": 85.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2026-12-18"
+        },
+        {
+          "monto": 200.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-01-29"
+        },
+        {
+          "monto": 100.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-01-29"
+        },
+        {
+          "monto": 230.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-03-05"
+        },
+        {
+          "monto": 115.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-03-05"
+        },
+        {
+          "monto": 260.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-04-09"
+        },
+        {
+          "monto": 130.0,
+          "moneda": "USD",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-04-09"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Arquitectos, diseñadores, estudios, empresas y estudiantes de cualquier país, con proyectos que tengan derecho a presentar. Cada categoría adicional se paga aparte",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sin_sitio",
+        "pais": null,
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": null,
+        "lat": null,
+        "lng": null,
+        "precision": "ninguna"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-04-09",
+        "cierre": "2027-04-12",
+        "resultados": "2027-05-14",
+        "cierre_hora_informada": false
+      },
+      "premios": {
+        "total": null,
+        "moneda": null,
+        "detalle": "Distinción y difusión de los proyectos ganadores; el trofeo es opcional y se paga aparte"
+      },
+      "organizador": {
+        "nombre": "International Architecture & Design Awards (ad-c)",
+        "tipo": "plataforma_comercial"
+      },
+      "url_oficial": "https://ad-c.org/",
+      "url_bases": "https://ad-c.org/terms-and-conditions-iada/",
+      "fuentes": [
+        {
+          "nombre": "ad-c.org",
+          "url": "https://ad-c.org/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:01-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.85,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
+      "id": "kaira-looro-architecture-competition-2027-health-center-2027",
+      "slug": "kaira-looro-architecture-competition-2027-health-center-2027",
+      "titulo": "Kaira Looro Architecture Competition 2027 – Health Center",
+      "resumen": "Concurso humanitario para diseñar un centro de salud en una zona rural del sur de Senegal. La inscripción abre el 8 de enero de 2027 y cuesta desde 60 € por equipo, más un 4 % de gestión. El primer premio es de 6.000 € con una pasantía en Kengo Kuma & Associates.",
+      "tipo": "concurso",
+      "categorias": [
+        "salud",
+        "humanitario",
+        "estudiantes"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 60.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-02-28"
+        },
+        {
+          "monto": 90.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-04-12"
+        },
+        {
+          "monto": 120.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-05-26"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Cualquier persona mayor de 18 años, sola o en equipos de hasta 5; al menos un integrante debe tener 35 años o menos. Proyectos en inglés",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "SN",
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": null,
+        "lat": 14.47506,
+        "lng": -14.45296,
+        "precision": "pais"
+      },
+      "fechas": {
+        "apertura": "2027-01-08",
+        "cierre_inscripcion": "2027-05-26",
+        "cierre": "2027-06-06T23:59:00+01:00",
+        "resultados": "2027-07-06",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": 9000.0,
+        "moneda": "EUR",
+        "detalle": "1.º 6.000 € y pasantía en Kengo Kuma & Associates; 2.º 2.000 € y 3.º 1.000 €, con pasantías en EMBT, Adjaye Associates o SBGA; menciones honoríficas de 100 €"
+      },
+      "organizador": {
+        "nombre": "Balouo Salo (Kaira Looro)",
+        "tipo": "ong"
+      },
+      "url_oficial": "https://www.kairalooro.com/",
+      "url_bases": "https://www.kairalooro.com/competition-terms.html",
+      "fuentes": [
+        {
+          "nombre": "www.kairalooro.com",
+          "url": "https://www.kairalooro.com/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:08-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.85,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
+      "id": "the-next-house-usa-2027",
+      "slug": "the-next-house-usa-2027",
+      "titulo": "The Next House: USA 2027",
+      "resumen": "Concurso de ideas de Buildner para diseñar un prototipo de vivienda que se pueda replicar en los distintos climas de Estados Unidos. Está abierto a todos y no pide título profesional. La inscripción cuesta 135 € hasta el 13 de enero y después sube; se puede pagar en 3 cuotas y se suma un IVA de 4,5 %. Los ganadores quedan invitados a la final de la Buildner Medal.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "vivienda"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 135.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-01-13"
+        },
+        {
+          "monto": 156.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-03-24"
+        },
+        {
+          "monto": 165.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-06-10"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Abierto a todos, incluidos estudiantes, sin título profesional",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sitio_proyecto",
+        "pais": "US",
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": null,
+        "lat": 39.78373,
+        "lng": -100.44588,
+        "precision": "pais"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-06-10",
+        "cierre": "2027-07-12T23:59:00+01:00",
+        "resultados": "2027-09-21",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": null,
+        "moneda": null,
+        "detalle": "Cuatro ganadores con título, seis menciones honoríficas e invitación a la final de la Buildner Medal (fondo de 50.000 €); no tiene premio en efectivo propio"
+      },
+      "organizador": {
+        "nombre": "Buildner",
+        "tipo": "plataforma_comercial"
+      },
+      "url_oficial": "https://architecturecompetitions.com/nexthouse2027/",
+      "url_bases": null,
+      "fuentes": [
+        {
+          "nombre": "architecturecompetitions.com",
+          "url": "https://architecturecompetitions.com/nexthouse2027/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:22-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.8,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
+      "id": "pavilion-atlas-2027",
+      "slug": "pavilion-atlas-2027",
+      "titulo": "Pavilion Atlas 2027",
+      "resumen": "Concurso de ideas de Buildner para diseñar un pabellón. Está abierto a todos y no pide título profesional. La inscripción cuesta 135 € hasta el 20 de enero y después sube; se puede pagar en 3 cuotas y se suma un IVA de 4,5 %. Los ganadores quedan invitados a la final de la Buildner Medal.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "pabellón"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 135.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-01-20"
+        },
+        {
+          "monto": 156.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-04-15"
+        },
+        {
+          "monto": 165.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-06-17"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Abierto a todos, sin título profesional",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sin_sitio",
+        "pais": null,
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": null,
+        "lat": null,
+        "lng": null,
+        "precision": "ninguna"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-06-17",
+        "cierre": "2027-07-19T23:59:00+01:00",
+        "resultados": "2027-10-05",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": null,
+        "moneda": null,
+        "detalle": "Cuatro ganadores con título, seis menciones honoríficas e invitación a la final de la Buildner Medal (fondo de 50.000 €)"
+      },
+      "organizador": {
+        "nombre": "Buildner",
+        "tipo": "plataforma_comercial"
+      },
+      "url_oficial": "https://architecturecompetitions.com/pavilionatlas2027/",
+      "url_bases": null,
+      "fuentes": [
+        {
+          "nombre": "architecturecompetitions.com",
+          "url": "https://architecturecompetitions.com/pavilionatlas2027/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:38-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.7,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
+      "id": "microhome-2027",
+      "slug": "microhome-2027",
+      "titulo": "MICROHOME 2027",
+      "resumen": "Concurso de ideas de Buildner sobre microviviendas, que pueden ubicarse en cualquier lugar del mundo. Está abierto a todos y no pide título profesional. La inscripción cuesta 135 € hasta el 14 de enero y después sube; se puede pagar en 3 cuotas y se suma un IVA de 4,5 %. Los ganadores quedan invitados a la final de la Buildner Medal.",
+      "tipo": "concurso",
+      "categorias": [
+        "ideas",
+        "vivienda"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 135.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-01-14"
+        },
+        {
+          "monto": 156.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-03-25"
+        },
+        {
+          "monto": 165.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-06-16"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Abierto a todos, individual o equipos de hasta 4",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sin_sitio",
+        "pais": null,
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": null,
+        "lat": null,
+        "lng": null,
+        "precision": "ninguna"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-06-16",
+        "cierre": "2027-07-21T23:59:00+01:00",
+        "resultados": "2027-09-28",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": null,
+        "moneda": null,
+        "detalle": "Cuatro ganadores con título, seis menciones honoríficas e invitación a la final de la Buildner Medal (fondo de 50.000 €); no tiene premio en efectivo propio"
+      },
+      "organizador": {
+        "nombre": "Buildner",
+        "tipo": "plataforma_comercial"
+      },
+      "url_oficial": "https://architecturecompetitions.com/microhome2027/",
+      "url_bases": null,
+      "fuentes": [
+        {
+          "nombre": "architecturecompetitions.com",
+          "url": "https://architecturecompetitions.com/microhome2027/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:28-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.8,
+      "agregado": "2026-11-28T15:42:57-03:00"
+    },
+    {
+      "id": "buildner-unbuilt-award-2027",
+      "slug": "buildner-unbuilt-award-2027",
+      "titulo": "Buildner Unbuilt Award 2027",
+      "resumen": "Premio de Buildner para proyectos que no se construyeron: conceptuales, académicos o que no llegaron a obra. Hay tres categorías por tamaño (hasta 100 m², de 101 a 999 m² y más de 1.000 m²) y está abierto a todos, sin requisitos de título. Reparte 50.000 € y tiene tarifas reducidas para estudiantes.",
+      "tipo": "premio",
+      "categorias": [
+        "proyectos no construidos",
+        "estudiantes"
+      ],
+      "modalidad_entrada": "arancelada",
+      "aranceles": [
+        {
+          "monto": 75.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-02-04"
+        },
+        {
+          "monto": 65.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-02-04"
+        },
+        {
+          "monto": 105.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-05-06"
+        },
+        {
+          "monto": 85.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-05-06"
+        },
+        {
+          "monto": 140.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "general",
+          "vigente_hasta": "2027-09-15"
+        },
+        {
+          "monto": 120.0,
+          "moneda": "EUR",
+          "concepto": "inscripcion",
+          "aplica_a": "estudiantes",
+          "vigente_hasta": "2027-09-15"
+        }
+      ],
+      "alcance": "internacional",
+      "elegibilidad": {
+        "estudiantes": true,
+        "texto": "Abierto a todos, sin importar el país ni la titulación; idioma oficial: inglés",
+        "matricula_requerida": null
+      },
+      "elegible_desde_ar": true,
+      "ubicacion": {
+        "tipo": "sin_sitio",
+        "pais": null,
+        "provincia": null,
+        "provincia_iso": null,
+        "ciudad": null,
+        "lat": null,
+        "lng": null,
+        "precision": "ninguna"
+      },
+      "fechas": {
+        "apertura": null,
+        "cierre_inscripcion": "2027-09-15",
+        "cierre": "2027-10-18T11:59:00+01:00",
+        "resultados": "2027-12-07",
+        "cierre_hora_informada": true
+      },
+      "premios": {
+        "total": 50000.0,
+        "moneda": "EUR",
+        "detalle": "10.000 € al ganador de cada escala (pequeña, mediana y grande), 2.500 € por premio estudiante, un premio de 5.000 € para todas las categorías y cinco menciones de 500 € por escala"
+      },
+      "organizador": {
+        "nombre": "Buildner",
+        "tipo": "plataforma_comercial"
+      },
+      "url_oficial": "https://architecturecompetitions.com/unbuilt2027/",
+      "url_bases": null,
+      "fuentes": [
+        {
+          "nombre": "architecturecompetitions.com",
+          "url": "https://architecturecompetitions.com/unbuilt2027/",
+          "rol": "oficial",
+          "visto": "2026-11-28T15:26:33-03:00"
+        }
+      ],
+      "fecha_verificacion": "2026-11-28T15:42:57-03:00",
+      "estado_manual": null,
+      "confianza": 0.8,
+      "agregado": "2026-11-28T15:42:57-03:00"
     }
   ],
   "tasas": {
     "base": "USD",
-    "fecha": "Fri, 27 Nov 2026 00:02:31 +0000",
+    "fecha": "Sat, 28 Nov 2026 00:02:31 +0000",
     "fuente": "ExchangeRate-API (exchangerate-api.com)",
     "valores": {
-      "ARS": 1600.6872
+      "EUR": 0.913612,
+      "ARS": 1600.8752
     }
   }
 }
