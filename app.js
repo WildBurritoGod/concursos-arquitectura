@@ -391,13 +391,34 @@
     if (c._dias === 1) return { texto: `Cierra mañana${hora}`, clase: 'urgente' };
     return { texto: `Cierra en ${c._dias} días`, clase: c._estado === 'proxima_cierre' ? 'urgente' : '' };
   }
+  // Precio de referencia para tarjetas, mapa y calendario: el general que sigue vigente.
+  // Los precios para estudiantes, socios o matriculados quedan en la tabla de la ficha.
+  function precioReferencia(c) {
+    const pagos = c.aranceles.filter((a) => Number.isFinite(a.monto) && a.monto > 0);
+    if (!pagos.length) return null;
+    const ahora = new Date();
+    const limite = (a) => leerFecha(a.vigente_hasta);
+    let grupo = pagos.filter((a) => { const v = limite(a); return !v || v.fecha >= ahora; });
+    if (!grupo.length) { // todos vencidos: vale la última tarifa
+      const ultima = Math.max(...pagos.map((a) => limite(a).fecha.getTime()));
+      grupo = pagos.filter((a) => limite(a).fecha.getTime() === ultima);
+    }
+    const generales = grupo.filter((a) => !a.aplica_a || a.aplica_a === 'general');
+    const elegidos = (generales.length ? generales : grupo).slice().sort((a, b) => a.monto - b.monto);
+    return {
+      arancel: elegidos[0],
+      varios: new Set(elegidos.map((a) => `${a.moneda} ${a.monto}`)).size > 1,
+      para: generales.length ? '' : (T.aplica[elegidos[0].aplica_a] || '').toLowerCase(),
+    };
+  }
   function textoCosto(c) {
     if (c.modalidad_entrada === 'gratuita_abierta') return 'Gratuita';
     if (c.modalidad_entrada === 'arancelada') {
-      const pagos = c.aranceles.filter((a) => Number.isFinite(a.monto) && a.monto > 0).sort((a, b) => a.monto - b.monto);
-      if (!pagos.length) return 'Arancelada';
-      const a = pagos[0];
-      return `Arancelada · ${pagos.length > 1 ? 'desde ' : ''}${dinero(a.monto, a.moneda)}${aproxUSD(a.monto, a.moneda) ? ' (' + aproxUSD(a.monto, a.moneda) + ')' : ''}`;
+      const p = precioReferencia(c);
+      if (!p) return 'Arancelada';
+      const { monto, moneda } = p.arancel;
+      const usd = aproxUSD(monto, moneda);
+      return `Arancelada · ${p.varios ? 'desde ' : ''}${dinero(monto, moneda)}${usd ? ` (${usd})` : ''}${p.para ? ` · ${p.para}` : ''}`;
     }
     return 'Costo sin informar';
   }
